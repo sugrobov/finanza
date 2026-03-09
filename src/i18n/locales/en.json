@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "register": "Register",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "welcome": "Welcome to Finanza",
+    "title": "Your Financial Status Is Our Goal",
+    "explore": "Explore More",
+    "about": {
+      "title": "About Us",
+      "subtitle": "We Help Our Clients To Grow Their Business",
+      "story": "Story",
+      "mission": "Mission",
+      "vision": "Vision",
+      "storyText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "storyText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit",
+      "missionText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "missionText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit",
+      "visionText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "visionText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit"
+    },
+    "facts": {
+      "clients": "Happy Clients",
+      "projects": "Projects Completed",
+      "staff": "Dedicated Staff",
+      "awards": "Awards Achieved"
+    },
+    "features": {
+      "title": "Why Choosing Us!",
+      "subtitle": "Few Reasons Why People Choosing Us!",
+      "fast": "Fast Executions",
+      "support": "Guide & Support",
+      "secure": "Financial Secure",
+      "readMore": "Read More"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Awesome Financial Services For Business",
+      "planning": "Financial Planning",
+      "investment": "Cash Investment",
+      "consultancy": "Financial Consultancy",
+      "loans": "Business Loans",
+      "experience": "25 Years Of Experience In Financial Support",
+      "secured": "Secured Loans",
+      "credit": "Credit Facilities",
+      "cash": "Cash Advanced"
+    },
+    "callback": {
+      "title": "Get In Touch",
+      "subtitle": "Request A Call-Back",
+      "name": "Your Name",
+      "email": "Your Email",
+      "mobile": "Your Mobile",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Submit Now"
+    },
+    "projects": {
+      "title": "Our Projects",
+      "subtitle": "We Have Completed Latest Projects"
+    },
+    "team": {
+      "title": "Our Team",
+      "subtitle": "Exclusive Team",
+      "member1": "Kate Winslet",
+      "member2": "Jac Jacson",
+      "member3": "Doris Jordan"
+    },
+    "testimonials": {
+      "title": "Testimonial",
+      "subtitle": "What Our Clients Say!",
+      "text": "Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat."
+    }
+  },
+  "about": {
+    "title": "About"
+  },
+  "projects": {
+    "title": "Projects",
+    "filter": {
+      "all": "All",
+      "web": "Web",
+      "mobile": "Mobile",
+      "design": "Design"
+    },
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "contact": {
+    "title": "Contact",
+    "form": {
+      "title": "If You Have Any Query, Please Contact Us",
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    }
+  },
+  "register": {
+    "title": "Register",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Register",
+      "haveAccount": "Already have an account?",
+      "login": "Login"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 6 characters",
+      "passwordUpper": "Password must contain at least one uppercase letter",
+      "passwordLower": "Password must contain at least one lowercase letter",
+      "passwordNumber": "Password must contain at least one number",
+      "passwordSpecial": "Password must contain at least one special character",
+      "confirmRequired": "Password confirmation is required",
+      "passwordsNotMatch": "Passwords do not match"
+    }
+  },
+  "login": {
+    "title": "Login",
+    "form": {
+      "login": "Login",
+      "password": "Password",
+      "submit": "Login",
+      "forgotPassword": "Forgot Password?",
+      "noAccount": "Don't have an account?",
+      "register": "Register"
+    },
+    "errors": {
+      "loginRequired": "Login is required",
+      "passwordRequired": "Password is required"
+    }
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "form": {
+      "email": "Email",
+      "submit": "Submit",
+      "back": "Back to Login"
+    }
+  },
+  "footer": {
+    "ourOffice": "Our Office",
+    "services": "Services",
+    "quickLinks": "Quick Links",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to our newsletter",
+    "yourEmail": "Your email",
+    "signUp": "SignUp",
+    "allRights": "All Right Reserved",
+    "designedBy": "Designed By",
+    "distributedBy": "Distributed By"
+  },
+  "404": {
+    "title": "404 Error",
+    "message": "Page Not Found",
+    "description": "We're sorry, the page you have looked for does not exist in our website!",
+    "goHome": "Go Back To Home"
+  }
+}

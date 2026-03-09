@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "О нас",
+    "projects": "Проекты",
+    "contact": "Контакты",
+    "register": "Регистрация",
+    "login": "Вход",
+    "logout": "Выход"
+  },
+  "home": {
+    "welcome": "Добро пожаловать в Finanza",
+    "title": "Ваше финансовое положение - наша цель",
+    "explore": "Узнать больше",
+    "about": {
+      "title": "О нас",
+      "subtitle": "Мы помогаем нашим клиентам развивать свой бизнес",
+      "story": "История",
+      "mission": "Миссия",
+      "vision": "Видение",
+      "storyText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "storyText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit",
+      "missionText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "missionText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit",
+      "visionText1": "Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore.",
+      "visionText2": "Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit"
+    },
+    "facts": {
+      "clients": "Счастливых клиентов",
+      "projects": "Проектов выполнено",
+      "staff": "Сотрудников",
+      "awards": "Наград получено"
+    },
+    "features": {
+      "title": "Почему выбирают нас!",
+      "subtitle": "Несколько причин выбрать нас",
+      "fast": "Быстрое выполнение",
+      "support": "Руководство и поддержка",
+      "secure": "Финансовая безопасность",
+      "readMore": "Читать далее"
+    },
+    "services": {
+      "title": "Наши услуги",
+      "subtitle": "Отличные финансовые услуги для бизнеса",
+      "planning": "Финансовое планирование",
+      "investment": "Денежные инвестиции",
+      "consultancy": "Финансовый консалтинг",
+      "loans": "Бизнес-кредиты",
+      "experience": "25 лет опыта в финансовой поддержке",
+      "secured": "Обеспеченные кредиты",
+      "credit": "Кредитные возможности",
+      "cash": "Денежные авансы"
+    },
+    "callback": {
+      "title": "Связаться с нами",
+      "subtitle": "Заказать обратный звонок",
+      "name": "Ваше имя",
+      "email": "Ваш Email",
+      "mobile": "Ваш телефон",
+      "subject": "Тема",
+      "message": "Сообщение",
+      "submit": "Отправить"
+    },
+    "projects": {
+      "title": "Наши проекты",
+      "subtitle": "Мы завершили последние проекты"
+    },
+    "team": {
+      "title": "Наша команда",
+      "subtitle": "Эксклюзивная команда",
+      "member1": "Екатерина Винслет",
+      "member2": "Яков Яковсон",
+      "member3": "Дорис Джордан"
+    },
+    "testimonials": {
+      "title": "Отзывы",
+      "subtitle": "Что говорят наши клиенты",
+      "text": "Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat."
+    }
+  },
+  "about": {
+    "title": "О нас"
+  },
+  "projects": {
+    "title": "Проекты",
+    "filter": {
+      "all": "Все",
+      "web": "Веб",
+      "mobile": "Мобильные",
+      "design": "Дизайн"
+    },
+    "prev": "Предыдущая",
+    "next": "Следующая"
+  },
+  "contact": {
+    "title": "Контакты",
+    "form": {
+      "title": "Если у вас есть вопросы, свяжитесь с нами",
+      "name": "Ваше имя",
+      "email": "Ваш Email",
+      "subject": "Тема",
+      "message": "Сообщение",
+      "send": "Отправить сообщение"
+    }
+  },
+  "register": {
+    "title": "Регистрация",
+    "form": {
+      "name": "Имя",
+      "email": "Email",
+      "password": "Пароль",
+      "confirmPassword": "Подтверждение пароля",
+      "submit": "Зарегистрироваться",
+      "haveAccount": "Уже есть аккаунт?",
+      "login": "Войти"
+    },
+    "errors": {
+      "nameRequired": "Имя обязательно",
+      "emailRequired": "Email обязателен",
+      "emailInvalid": "Неверный формат email",
+      "passwordRequired": "Пароль обязателен",
+      "passwordMin": "Пароль должен содержать минимум 6 символов",
+      "passwordUpper": "Пароль должен содержать хотя бы одну заглавную букву",
+      "passwordLower": "Пароль должен содержать хотя бы одну строчную букву",
+      "passwordNumber": "Пароль должен содержать хотя бы одну цифру",
+      "passwordSpecial": "Пароль должен содержать хотя бы один спецсимвол",
+      "confirmRequired": "Подтверждение пароля обязательно",
+      "passwordsNotMatch": "Пароли не совпадают"
+    }
+  },
+  "login": {
+    "title": "Вход",
+    "form": {
+      "login": "Логин",
+      "password": "Пароль",
+      "submit": "Войти",
+      "forgotPassword": "Забыли пароль?",
+      "noAccount": "Нет аккаунта?",
+      "register": "Зарегистрироваться"
+    },
+    "errors": {
+      "loginRequired": "Логин обязателен",
+      "passwordRequired": "Пароль обязателен"
+    }
+  },
+  "forgotPassword": {
+    "title": "Восстановление пароля",
+    "form": {
+      "email": "Email",
+      "submit": "Отправить",
+      "back": "Вернуться ко входу"
+    }
+  },
+  "footer": {
+    "ourOffice": "Наш офис",
+    "services": "Услуги",
+    "quickLinks": "Быстрые ссылки",
+    "newsletter": "Рассылка",
+    "newsletterText": "Подпишитесь на нашу рассылку",
+    "yourEmail": "Ваш email",
+    "signUp": "Подписаться",
+    "allRights": "Все права защищены",
+    "designedBy": "Дизайн от",
+    "distributedBy": "Распространяется"
+  },
+  "404": {
+    "title": "404 Ошибка",
+    "message": "Страница не найдена",
+    "description": "Извините, страница, которую вы ищете, не существует на нашем сайте!",
+    "goHome": "Вернуться на главную"
+  }
+}
